@@ -2,7 +2,7 @@
 
 ![temporary cover image or smth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZkrHk1Vbw_PhgRDbdulktKwDNIDv4XOarowyCPwL8w&s=10)
 
-## Book One: Bumble
+## BookOne:Bumble
 
 ### Prologue
 

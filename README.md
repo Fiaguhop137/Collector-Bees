@@ -1,6 +1,6 @@
 # Collector Bees
 
-The **Collector Bees** series is organized by book and chapter. Titles and file paths are stored in [`book.json`](./book.json), and the compiled manuscript is [`collectorbees.md`](./collectorbees.md).
+The **Collector Bees** series is organized by book and chapter. Titles and file paths are stored in [`book.json`](./book.json), and the compiled manuscript is [`collector_bees.md`](./collector_bees.md).
 
 ## Table of contents
 
@@ -18,9 +18,7 @@ The **Collector Bees** series is organized by book and chapter. Titles and file 
 - [Chapter Nine](./book_one/chapter_nine.md)
 - [Chapter Ten](./book_one/chapter_ten.md)
 
-### Brainstorming
-
-The brainstorming area is treated as a book and organized into its own topic-chapters:
+### Brainstorming Area
 
 - [Magic system](./brainstorming/magic_system.md)
 - [Characters](./brainstorming/characters.md)
