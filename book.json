@@ -1,0 +1,45 @@
+{
+    "series_title":"Collector Bees",
+    "output_file":"collectorbees.md",
+    "cover_image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZkrHk1Vbw_PhgRDbdulktKwDNIDv4XOarowyCPwL8w&s=10",
+    "cover_caption":"temporary cover image or smth",
+    "books":[
+        {
+            "title":"Bumble",
+            "display_title":"BookOne:Bumble",
+            "folder":"book_one",
+            "chapters":[
+                {"title":"Prologue","file":"prologue.md"},
+                {"title":"Chapter One","file":"chapter_one.md"},
+                {"title":"Chapter Two","file":"chapter_two.md"},
+                {"title":"Chapter Three","file":"chapter_three.md"},
+                {"title":"Chapter Four","file":"chapter_four.md"},
+                {"title":"Chapter Five","file":"chapter_five.md"},
+                {"title":"Chapter Six","file":"chapter_six.md"},
+                {"title":"Chapter Seven","file":"chapter_seven.md"},
+                {"title":"Chapter Eight","file":"chapter_eight.md"},
+                {"title":"Chapter Nine","file":"chapter_nine.md"},
+                {"title":"Chapter Ten","file":"chapter_ten.md"}
+            ]
+        },
+        {
+            "title":"Brainstorming",
+            "display_title":"Brainstorming",
+            "folder":"brainstorming",
+            "chapters":[
+                {"title":"Magic system","file":"magic_system.md"},
+                {"title":"Characters","file":"characters.md"},
+                {"title":"Naming system","file":"naming_system.md"},
+                {"title":"Social structure","file":"social_structure.md"},
+                {"title":"Politics and factions","file":"politics_and_factions.md"},
+                {"title":"Governance","file":"governance.md"},
+                {"title":"Hive layout","file":"hive_layout.md"},
+                {"title":"Tabilist synergies","file":"tabilist_synergies.md"},
+                {"title":"Future scene","file":"future_scene.md"},
+                {"title":"Series plan","file":"series_plan.md"},
+                {"title":"Story notes","file":"story_notes.md"},
+                {"title":"Credits","file":"credits.md"}
+            ]
+        }
+    ]
+}
