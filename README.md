@@ -41,4 +41,4 @@ Run this from the repository root to combine every book and chapter back into th
 python3 compile.py
 ```
 
-The script reads the series, book, and chapter headings from [`book.json`](./book.json), reads prose from the source files, and writes [`collectorbees.md`](./collectorbees.md).
+The script reads the series, book, and chapter headings from [`book.json`](./book.json), reads prose from the source files, and writes [`collector_bees.md`](./collector_bees.md).
