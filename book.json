@@ -6,7 +6,7 @@
     "books":[
         {
             "title":"Bumble",
-            "display_title":"BookOne:Bumble",
+            "display_title":"Book One: Bumble",
             "folder":"book_one",
             "chapters":[
                 {"title":"Prologue","file":"prologue.md"},
