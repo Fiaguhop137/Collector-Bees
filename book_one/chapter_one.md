@@ -170,7 +170,7 @@ For a moment, AmberHoney looked sad, but she quickly covered it up. "I'm fine, h
 
 "Lemme see that," PollenStem offered. AmberHoney obligingly turned around, showing a small tear in her wing. Wax filled the gap, allowing her to fly, but it would never be as good as before. 
 
-PollenStem inspected it, then moved the wax around a little, making it blend in with the wing more. 
+DewDrop inspected it, then moved the wax around a little, making it blend in with the wing more. 
 
 "Hey, that feels a little better," AmberHoney remarked, flapping her wings hopefully. 
 
