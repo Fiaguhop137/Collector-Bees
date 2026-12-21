@@ -1,13 +1,12 @@
 {
-    "series_title":"Collector Bees",
+    "title":"Collector Bees",
     "output_file":"collector_bees.md",
     "cover_image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZkrHk1Vbw_PhgRDbdulktKwDNIDv4XOarowyCPwL8w&s=10",
     "cover_caption":"temporary cover image or smth",
     "books":[
         {
-            "title":"Bumble",
-            "display_title":"Book One: Bumble",
-            "folder":"book_one",
+            "title":"Book One: Bumble",
+            "folder":"bumble",
             "chapters":[
                 {"title":"Prologue","file":"prologue.md"},
                 {"title":"Chapter One","file":"chapter_one.md"},

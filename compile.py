@@ -8,12 +8,12 @@ def read_text(path):
     return text+"\n" if text else ""
 metadata=json.loads(METADATA.read_text(encoding="utf-8"))
 OUTPUT=ROOT/metadata["output_file"]
-parts=[f"# {metadata['series_title']}\n"]
+parts=[f"# {metadata['title']}\n"]
 cover_image=metadata.get("cover_image")
 if cover_image:
     parts.append(f"\n![{metadata['cover_caption']}]({cover_image})\n")
 for book in metadata["books"]:
-    parts.append(f"\n## {book['display_title']}\n")
+    parts.append(f"\n## {book['title']}\n")
     for chapter in book["chapters"]:
         chapter_path=ROOT/book["folder"]/chapter["file"]
         if not chapter_path.is_file():
