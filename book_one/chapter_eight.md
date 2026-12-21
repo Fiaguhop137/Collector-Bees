@@ -20,7 +20,7 @@ AmberHoney protested, "Hey! My name-"
 
 ***No,*** Minder corrected. ***S5 is for the first-class fighters. You are in second-class, so you are at E3.*** 
 
-"Oh," DewDrop mumbled. "'mkay." 
+"Oh," DewDrop mumbled. "'Mmkay." 
 
 The last thing he heard before flying up was Minder telling PollenStem to go to W7 instead of the garden outside. *W7? Aren't west Combs reserved for... gold stripped bees?* 
 
@@ -40,7 +40,7 @@ E3 was like any other Comb. Fighter bees were training on top. A good amount, ma
 
 The other bees following SilverWing's exercise had stopped. One of them was mimicking SilverWing's actions, until she realized it wasn't part of the exercise. DewDrop giggled, then walked over to the group. SilverWing started again, and while DewDrop tripped over the quick motion at first, he quickly got the hang of it. 
 
-SilverWing added a new motion to the pattern, and DewDrop tried it, failed terribly, and somehow ended up facedown in the wax. The bee next to him helped him up, and showed him the motion again, but slower. DewDrop repeated it, and fell on his face again. The bee laughed, and helped him up again, "I'm MoonShine." 
+SilverWing added a new motion to the pattern, and DewDrop tried it, failed terribly, and somehow ended up facedown in the wax. The bee next to him helped him up, and showed him the motion again, but slower. DewDrop repeated it, and fell on his face again. The bee laughed, and helped him up again. "I'm MoonShine." 
 
 DewDrop thanked MoonShine. MoonShine guided his arm through the motion. DewDrop did it again a few times on his own, then went to rejoin the bees. The pattern had gotten far more complex while he left, but SilverWing noticed he came back and quickly adjusted back to the simpler movement. 
 
@@ -54,4 +54,4 @@ SilverWing slowly added more movements and complexity to the exercise, until Dew
 
 "Really?" AmberHoney asked. "What happened?" 
 
-"Well," PollenStem began. "First... 
+"Well," PollenStem began. "First..." 

@@ -76,13 +76,13 @@ They flew off back for their hex.
 
 "Hey! No fair!" DewDrop called after her, chasing after her, "You started early!" 
 
-"I see a daisy!" AmberHoney shouted, her eyes gleaming as she spotted the tall, bright flower standing proud in the meadow, "Last one there is a wilted flower!" 
+"I see a daisy!" AmberHoney shouted, her eyes gleaming as she spotted the tall, bright flower through the hive opening, "Last one there is a wilted flower!" 
 
 DewDrop laughed, catching up to AmberHoney, "You're on!" 
 
 As they zoomed towards the daisy, DewDrop suddenly felt a strange sensation, a tingling that coursed through him. It was as if his wings were adjusting to his movements in a way he'd never felt before. He glided smoothly, narrowly edging ahead of AmberHoney. *Is this what flying is like?* 
 
-DewDrop took in the sweet scent of drying nectar, the warm orange glow of the Hive, and the ever-present buzzing of working bees. All of it seemed quiet compared to his own wingbeats. He saw the entrance to the Hive right up ahead, and the bright midday sun shone brightly. Normally, seeing the sun was half a day's trek, crawling across the honeycomb. Now, he could take the view every day. 
+DewDrop took in the sweet scent of drying nectar, the warm orange glow of the Hive, and the ever-present buzzing of working bees. All of it seemed quiet compared to his own wingbeats. He saw the entrance to the Hive right up ahead, and the midday sun shone brightly. Normally, seeing the sun was half a day's trek, crawling across the honeycomb. Now, he could take the view every day. 
 
 He soared upwards, brushing the ceiling, and took everything in. There was just so much going on in the Hive, and every piece of it made perfect sense. He noticed a pod of learners, just like him, flying in rough formation behind a guide. A large group of bees were on the S5 Comb, stinging at the air and smacking each other. That must be the fighter training. It looks like a lot of fun! 
 

@@ -1,13 +1,12 @@
+DewDrop stood up, smiling. BloomFeather led DewDrop back to the Hive Center, where PollenStem was waiting. "DewDrop passed." 
 
-DewDrop stood up, smiling. BloomFeather led DewDrop back to the Hive Center, where PollenStem was waiting, "DewDrop passed." 
+DewDrop noticed PollenStem already had two silver strips. She hurried over to him. "That's great news!" 
 
-DewDrop noticed PollenStem already had two silver strips. She hurried over to him, "That's great news!" 
-
-"Yeah! Wait- what did you end up becoming?" DewDrop asked, letting the Hiver take off his silver strips. 
+"Yeah! Wait, so what did you end up becoming?" DewDrop asked, letting the Hiver take off his silver strips. 
 
 "I ended up as a gardener. It's weird, I asked to apply and they were just like 'sure you got it' without testing me at all!" PollenStem recounted as the Hiver helped DewDrop put on his two new shiny strips. 
 
-"Oh. Well at lea-" DewDrop started, but AmberHoney smacked into him mid-sentence. CheeryCherryCheer followed close behind, and PollenStem just barely dodged her. 
+"Oh. Well, at lea-" DewDrop started, but AmberHoney smacked into him mid-sentence. SunDrop followed close behind, and PollenStem just barely dodged her. 
 
 "Hey! Guess what? I passed! Wait, why do you only have two strips? Wait, did you pass already? Oh, PollenStem, you passed too! That's great! Wait, does this mean I'm the last one to pass?" AmberHoney babbled excitedly as the Hiver pulled off her old strips. 
 
@@ -19,7 +18,7 @@ DewDrop noticed PollenStem already had two silver strips. She hurried over to hi
 
 "DewDrop, why don't you find our new hexes? I'll stay here with AmberHoney." PollenStem offered. 
 
-DewDrop went to fly back to their hexes. *Wait a second. We just passed applications. Shouldn't we get new hexes? I guess they trust us to figure it out.* Grabbing the small amount of honey in the hex, he asked the nearest bee where he could find WaxNectar. Flying where they pointed him, he soon found WaxNectar with two third class bees. 
+DewDrop went to fly back to their hexes. *Wait a second. We just passed applications. Shouldn't we get new hexes? I guess they trust us to figure it out.* Peeling off the small amount of recently ripened honey in the hex, he asked the nearest bee where he could find WaxNectar. Flying where they pointed him, he soon found WaxNectar with two third-class bees. 
 
 "Hey, DewDrop! I'm just bringing LeafFall and GreenLeaf to their new hexes, then I can help you," WaxNectar explained, helping LeafFall get situated. 
 
@@ -27,7 +26,7 @@ DewDrop went to fly back to their hexes. *Wait a second. We just passed applicat
 
 "I need to find my second-class hex," DewDrop explained. "And also, are they separated by job?" 
 
-"Oh. All the second-class hexes are over there, on the east wall. You can pick whichever one you want." WaxNectar explained, gesturing at a long row of Combs. 
+"Oh. All the second-class hexes are over there, on the east wall. You can pick whichever one you want," WaxNectar explained, gesturing at a long row of Combs. 
 
 "Wait, really?" DewDrop buzzed. 
 

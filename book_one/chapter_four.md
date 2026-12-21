@@ -1,4 +1,4 @@
-"Good Morning," DewDrop yawned, rubbing sleep out of his eyes. 
+"Good morning," DewDrop yawned, rubbing sleep out of his eyes. 
 
 "Mmmph," AmberHoney buzzed and flipped over in her hex. 
 
@@ -16,7 +16,7 @@ The three fell in a decidedly undignified pile on the floor.
 
 DewDrop extracted himself from the pile and turned around. A large, intimidating bee stood behind him. 
 
-"Follow me!" The bee barked. "My name is ThornPetal." 
+"Follow me!" the bee barked. "My name is ThornPetal." 
 
 "Okay?" AmberHoney asked, having detached herself from PollenStem. 
 
@@ -36,9 +36,9 @@ ThornPetal flew toward the S5 Comb.
 
 ***I'll put in an early request. You still have to do your helper and gardener tryouts, but I can have your request accelerated,*** Minder promised. ***And yes, I can hear your thoughts. It's kinda my job.*** 
 
-Dozens of bees stood in rows, grappling with each other. Every now and then, a bee spiraled into the air. DewDrop flew down, and ThornPetal directed him to a bee not much larger than himself with only one silver strip. 
+Dozens of bees stood in rows, grappling with each other. Every now and then, a bee spiraled into the air. DewDrop flew down, and ThornPetal directed him to a bee not much larger than himself with only one silver strip. She then pointed AmberHoney at a tall bee, and PollenStem at a burly one. Both had two silver strips. 
 
-"Watch the shoulders, not the swings! Let the bigger bee commit first!" ThornPetal barked at the crowd as DewDrop walked up to his assigned sparring partner.
+"Watch the shoulders, not the swings! Let the bigger bee commit first!" ThornPetal barked at the crowd as DewDrop walked up to his assigned sparring partner. 
 
 "Hey," the bee introduced herself. "I'm SilverWing." 
 
@@ -46,7 +46,7 @@ Dozens of bees stood in rows, grappling with each other. Every now and then, a b
 
 "Yah," SilverWing confirmed. 
 
-All DewDrop saw was a flash of silver, and suddenly he was on his back lying on the floor, contemplating his life choices. DewDrop got up awkwardly. 
+DewDrop saw a flash of silver, which he hastily tried to block, but ended up on his back lying on the floor, contemplating his life choices and staring at the ceiling. DewDrop got up awkwardly. 
 
 "Are you okay? I hope I didn't hurt you!" SilverWing buzzed. 
 
@@ -70,13 +70,13 @@ On their way back toward their hexes, Minder spoke. ***Proceed to Helper tryouts
 
 "Helper?" AmberHoney asked. "Finally! Something useful instead of getting smacked around like a wax ball." 
 
-*I didn't expect the Helper training place thingy to be in the Hive Center.* A bee with two silver strips greeted them with a smile. 
+*I didn't expect the Helper training area to be in the Hive Center.* A bee with two silver strips greeted them with a smile. 
 
 "Welcome, welcome! I'm SunDrop. I'll be guiding you through today's task. We helpers do the odd jobs and little tasks that keep the Hive running like repairing wax walls, tending eggs, supporting the healers, offering advice and support to those who need it, that sort of thing. We're going to start small today by patching cracks." 
 
 "The top of the E5 Comb has been accumulating cracks due to the recent rain. Our job today is to patch it up and rewax the outside to waterproof it," SunDrop flew off, with the trio close behind. 
 
-"Here's the trick," SunDrop explained. "You wet the wax just enough to make it malleable, then smooth it into the cracks. Too wet and it melts into honey, too dry and it crumbles." 
+"Here's the trick," SunDrop explained. "You wet the wax just enough to make it malleable, then smooth it into the cracks. Too wet and it melts into mush, too dry and it crumbles." 
 
 DewDrop tried first. He pressed too firmly, and the wax blob slid off, splattering down the wall. 
 

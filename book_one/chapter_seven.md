@@ -30,7 +30,7 @@ Minder paused for a moment, as if thinking.
 
 "Oh, so then I what, Tabiled you two?" PollenStem asked. 
 
-"I guess." DewDrop conceded. "But wouldn't it be Tabilililismifedingisted?" 
+"I guess," DewDrop conceded. "But wouldn't it be Tabilililismifedingisted?" 
 
 "Um, no?" AmberHoney replied. "What did you even just say?" 
 
@@ -48,11 +48,11 @@ PollenStem looked down at the floor, the lime glow fading from her stripes.
 
 "Hey," DewDrop began. "You didn't throw us around. You just... talked to us. In our heads." 
 
-"But Minder could," PollenStem worried. "And if I'm going to be like her... " 
+"But Minder could," PollenStem worried. "And if I'm going to be like her..." 
 
 AmberHoney looked around the hex. "Why do you think this was the Queen's old hex?" 
 
-"I don't know," PollenStem admitted. "Why would Minder care?" 
+"I don't know," PollenStem repeated. "Why would Minder care?" 
 
 DewDrop walked over to the walls, examining them. They looked normal, just wax and honey like any other hex. 
 

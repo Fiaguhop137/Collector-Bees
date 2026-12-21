@@ -2,7 +2,7 @@
 
 Landing on W7, there was a bee with three gold strips, a Minder. I've never seen one in real life before! She told me her name was AzureWind. She brought me inside. The W7 Comb wasn't really a Comb after all. It was more like the Hive Center, but smaller and hidden inside the Comb. There were piles of honey everywhere, and every single bee there was a Minder. AzureWind brought me over to something that looked like a big, incomplete hex. 
 
-Then AzureWind was all like 'First, I need to teach you Telepathy. Use that Honey to Tabil me, and set down your defenses.' 
+Then AzureWind was all like 'First, I need to teach you Telepathy. Use that honey to Tabil me, and set down your defenses.' 
 
 'Defenses?' I asked. 'What do you mean?' 
 
@@ -20,7 +20,7 @@ Then AzureWind was all like 'First, I need to teach you Telepathy. Use that Hone
 
 'How do I turn it off?' I asked AzureWind. 
 
-'Close your eyes. Visualize your mind as you, and a fence surrounding you, then knock down the fence.' AzureWind instructed. 
+'Close your eyes. Visualize your mind as you, and a fence surrounding you, then knock down the fence,' AzureWind instructed. 
 
 'Um, I think it's down now?' I guessed, unsure. 
 
@@ -28,7 +28,7 @@ AzureWind grabbed a handful of honey, and it flashed like a bright lime color. H
 
 ***There. Much better,*** AzureWind Tabiled. 
 
-***Woah. That's so weird, having a voice in my head,*** I Tabiled to AzureWind after grabbing another bunch. 
+***Whoa. That's so weird, having a voice in my head,*** I Tabiled to AzureWind after grabbing another bunch. 
 
 ***And now you can be Tabiled to, you won't need this anymore,*** AzureWind Tabiled, pulling off that weird lime strip they put on me, along with one near my head I didn't know even existed." 
 
@@ -36,7 +36,7 @@ That last sentence erased itself from DewDrop's mind.
 
 "What?" AmberHoney asked, "I couldn't hear the last part." 
 
-"I buzzed, AzureWind pulled off that weird lime strip they put on me, along with one near my head I didn't know even existed." PollenStem repeated, but it was again taken from DewDrop's mind. 
+"I buzzed, 'AzureWind pulled off that weird lime strip they put on me, along with one near my head I didn't know even existed.'" PollenStem repeated, but it was again taken from DewDrop's mind. 
 
 "... what?" DewDrop asked, "I'm sorry, it's like I'm hearing you, but then like forgetting immediately or something." 
 
@@ -60,7 +60,7 @@ That last sentence erased itself from DewDrop's mind.
 
 'Well that's rude,' AzureWind buzzed. 'Anyway, I need to show you Telekinesis and Teleportation.' 
 
-'Well it's rude to go snooping in other people's minds without their permission,' I argued. 'Wait what's Telekinesis and Teleportation?' 
+'Well it's rude to go snooping in other people's minds without their permission,' I argued. 'Wait, what are Telekinesis and Teleportation?' 
 
 'Normally, I would spend a while getting you started, but seeing how quickly you picked up Telepathy, I'm going to just let you try it first.' 
 
@@ -90,12 +90,20 @@ So then after thinking really super extra hard about being able to walk through 
 
 AmberHoney snorted. 
 
-PollenStem stuck out her tongue at AmberHoney, "ANYWAYS, I then proceeded to show off my AWESOME Telekinesis skills, which I was of course a NATURAL at." 
+PollenStem stuck out her tongue at AmberHoney. "ANYWAYS, I then proceeded to show off my AWESOME Telekinesis skills, which I was of course a NATURAL at." 
 
 ***Suuure,*** Minder Tabiled. ***She spent three hours trying to make a wax ball move.*** 
 
-*Shhh,* PollenStem Tabiled back. 
+***Shhh,*** PollenStem Tabiled back. 
 
-***Don't you 'shhh' me. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder Tabiled. 
+***Don't you 'shhh' me,*** Minder shot back. 
 
-DewDrop's eyelids suddenly got way heavier. "Bleh," DewDrop managed to get out before Minder forced him to sleep. 
+"SO THEN," PollenStem started her story again. "I asked AzureWind if there were any other Tabilist magic power things. 
+
+'Well,' AzureWind replied. 'There is one other one. But there can only ever be one: **The Telepax.**' 
+
+She said this **SO DRAMATICALLY** by the way. Like it was so over the top. But then she explained that Telepax is a special power possessed only by the queen. It lets her know everything, do anything, and be everywhere. So basically Telepacificatrices are super powerful, which makes sense cuz she's the queen." 
+
+***I should mention that these powers are largely myth. If she actually had these powers, I'd be long dead. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder interrupted. 
+
+DewDrop's eyelids suddenly grew heavy. "Bleh," DewDrop managed to get out before Minder forced him to sleep. 

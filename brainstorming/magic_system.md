@@ -5,3 +5,5 @@ The early idea was that a Tabilist would do a funny dance while saying a funny s
 Everyone has some amount of power, but how much they get determines their possible jobs. There are three powers: Telepathy, Telekinesis, and Teleportation.
 
 Telepathy needs honey. Telekinesis needs honey and a wax object to move; it can only move wax, but wax is common in bee society. Teleportation needs honey and a small, flat wax piece to act as the portal.
+
+Telepacificatrix is the word for a bee who can do Telepax. The plural is Telepacificatrices

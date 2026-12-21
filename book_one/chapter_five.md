@@ -2,11 +2,11 @@ The next few days were a blur. In the mornings, he'd go to a tryout. He always l
 
 "I still don't get why you like it so much," AmberHoney complained, rubbing her arm. 
 
-"Well you like helping because you're really good at it right?" 
+"Well, you like helping because you're really good at it right?" 
 
 "Right... " 
 
-"Well I'm really good at fighting, so I like it." 
+"Well, I'm really good at fighting, so I like it." 
 
 "Huh. Never thought about it that way." 
 
@@ -48,7 +48,7 @@ She didn't wait for his answer. A mere wingbeat later, she was already on him.
 
 DewDrop flinched sideways just in time, her foreleg slicing past his antenna with enough breeze to make it twitch. *Oh, great. No warm-up. That's beautiful.* 
 
-"Don't feel bad if you fail," BloomFeather called, hovering back a pace and shifting preparing another attack. "We only take the best Fighters." 
+"Don't feel bad if you fail," BloomFeather called, hovering back a pace and shifting to prepare another attack. "We only take the best Fighters." 
 
 "Don't worry. I'll pass," DewDrop shot back, shaking off the pain. 
 

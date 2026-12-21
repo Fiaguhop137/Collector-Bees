@@ -4,11 +4,11 @@ Back at their hexes, the three bees carefully spread their leftover nectar over 
 
 "Hopefully we won't need it though," AmberHoney added. "It's better just to succeed on the free tries." 
 
-"Well it's good to start saving up early," PollenStem remarked. "At this rate we should have enough for another attempt by the end of our learner grace period." 
+"Well, it's good to start saving up early," PollenStem remarked. "At this rate we should have enough for another attempt by the end of our learner grace period." 
 
 "Only one?" DewDrop asked anxiously. 
 
-"Well hopefully at least two of us make it," PollenStem buzzed. 
+"Well, hopefully at least two of us make it," PollenStem buzzed. 
 
 "I don't know about you, but if anyone fails I'm staying behind with them," AmberHoney promised. "Then we can try again together and they won't be alone." 
 
@@ -104,4 +104,12 @@ A gardener came over, picked up the good pollen and left. Another grabbed the ba
 
 "Thanks for teaching us!" AmberHoney called. "That was fun!" 
 
-PollenStem led the way to their hexes, and they snuggled in to sleep. 
+PollenStem led the way to their hexes.
+
+"Hey AmberHoney, can I sleep with you?" DewDrop asked. 
+
+"Oh!" AmberHoney responded. "Uh... sure!"
+
+"Cuz like my hex is covered in honey an-" DewDrop clarified.
+
+"Oh. No it's fine; you can still sleep with me," AmberHoney buzzed, snuggling in to sleep with DewDrop. 
