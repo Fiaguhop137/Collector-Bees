@@ -190,7 +190,7 @@ They soon reached the third-class worker hexes. "Well, here you are," their guid
 
 For a moment, AmberHoney looked sad, but she quickly covered it up. "I'm fine, honestly!" AmberHoney buzzed. "My left wing will take a while to heal, but other than that, I'm all okay now." 
 
-"Lemme see that," PollenStem offered. AmberHoney obligingly turned around, showing a small tear in her wing. Wax filled the gap, allowing her to fly, but it would never be as good as before. 
+"Lemme see that," DewDrop offered. AmberHoney obligingly turned around, showing a small tear in her wing. Wax filled the gap, allowing her to fly, but it would never be as good as before. 
 
 DewDrop inspected it, then moved the wax around a little, making it blend in with the wing more. 
 
