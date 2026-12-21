@@ -862,7 +862,7 @@ PollenStem stuck out her tongue at AmberHoney. "ANYWAYS, I then proceeded to sho
 
 She said this **SO DRAMATICALLY** by the way. Like it was so over the top. But then she explained that Telepax is a special power possessed only by the queen. It lets her know everything, do anything, and be everywhere. So basically Telepacificatrices are super powerful, which makes sense cuz she's the queen." 
 
-***I should mention that these powers are largely myth. If she actually had these powers, I'd be long dead. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder interrupted. 
+***I should mention that those powers are largely myth. If she actually had these powers, I'd be long dead. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder interrupted. 
 
 DewDrop's eyelids suddenly grew heavy. "Bleh," DewDrop managed to get out before Minder forced him to sleep.
 
