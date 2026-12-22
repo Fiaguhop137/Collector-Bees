@@ -960,6 +960,10 @@ AmberHoney started. "Yes! In fact, pax means peace. Almost as if giving a hint a
 
 ***I have to say, I've never heard that theory before,*** Minder interjected. ***I'm also here to complain that you made me wake up at the crack of dawn to Mind you.*** 
 
+"But wouldn’t it be a force for peace?" DewDrop asked, ignoring Minder. 
+
+"Well, yes! Think about it. There hasn't been a major war for years because Wasp Hive is too scared of the supposed powers the queen has," AmberHoney buzzed. "And on top of that, there aren't even any rebellions because we're all too docile to do anything!" 
+
 TBC
 
 ## Brainstorming
