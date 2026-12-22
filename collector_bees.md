@@ -950,7 +950,7 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 "Well good morning to you too Ambe-" DewDrop slurred, finally getting up. 
 
-"Firstly, my name is AmberHoney. Secondly, how can you be sleeping at a time like this? We just found out PollenStem has some kind of magic Tabilism powers, and neither of us care," AmberHoney complained. "It's almost like... a force is pressing on us at all times. Like an overwhelming, oppressive hand on our emotions at all times." 
+"Firstly, my name is AmberHoney. Secondly, how can you be sleeping at a time like this? We just found out PollenStem has some kind of magic Tabilism powers, and neither of us care," AmberHoney complained. "It's almost like... a force is pressing on us at all times. Like an overwhelming, oppressive hand on our emotions. Permanently." 
 
 "Well, that's... a cheerful thought to wake up to," DewDrop responded. 
 
