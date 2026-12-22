@@ -862,7 +862,7 @@ PollenStem stuck out her tongue at AmberHoney. "ANYWAYS, I then proceeded to sho
 
 She said this **SO DRAMATICALLY** by the way. Like it was so over the top. But then she explained that Telepax is a special power possessed only by the queen. It lets her know everything, do anything, and be everywhere. So basically Telepacificatrices, which is in fact the actual name for bees with Telepax, are super powerful and magical, which makes sense cuz she's the queen." 
 
-***I should mention that those powers are largely myth. If she actually had these powers, I'd be long dead. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder interrupted. 
+***I should mention that those powers are largely myth. If she actually had those powers, I'd be long dead. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder interrupted. 
 
 DewDrop's eyelids suddenly grew heavy. "Bleh," DewDrop managed to get out before Minder forced him to sleep.
 
@@ -938,7 +938,7 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 *Wai-* DewDrop thought, but PollenStem was already gone. 
 
-"That was interesting," DewDrop buzzed aloud. His own voice sounded odd to him aloud, after speaking in his head for so long.
+"That was interesting," DewDrop buzzed aloud. His own voice sounded odd to him, after speaking in his head for so long.
 
 ### Chapter Eleven
 
@@ -950,13 +950,13 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 "Well good morning to you too Ambe-" DewDrop slurred, finally getting up. 
 
-"Firstly, my name is AmberHoney. Secondly, how can you be sleeping at a time like this? We just found out PollenStem has some kind of magic Tabilism powers, and neither of us care," AmberHoney complained. "It's almost like... a force is pressing on us at all times. Like a overwhelming, oppressive hand on our emotions at all times." 
+"Firstly, my name is AmberHoney. Secondly, how can you be sleeping at a time like this? We just found out PollenStem has some kind of magic Tabilism powers, and neither of us care," AmberHoney complained. "It's almost like... a force is pressing on us at all times. Like an overwhelming, oppressive hand on our emotions at all times." 
 
-"Well thats... a cheerful thought to wake up to," DewDrop responded. 
+"Well, that's... a cheerful thought to wake up to," DewDrop responded. 
 
 "Like... Telepax?" PollenStem supplied. 
 
-AmberHoney started. "Yes! In fact, pax means peace. Almost as if giving a hint as to the power. What if Telepax allows it's user to **control the emotions of other bees**?" 
+AmberHoney started. "Yes! In fact, pax means peace. Almost as if giving a hint as to the power. What if Telepax allows its user to **control the emotions of other bees**?" 
 
 ***I have to say, I've never heard that theory before,*** Minder interjected. ***I'm also here to complain that you made me wake up at the crack of dawn to Mind you.*** 
 
