@@ -40,7 +40,7 @@ Pollen landed beside Dew. Amber landed on Pollen.
 
 A voice sounded in Dew's head. It felt almost like he was thinking it, but he knew these weren't his own thoughts, ***Hello, Dew. I'm your Minder. I'll be giving you tasks, directions, and general advice. Your wings should be dried now. Today, you can just practice flying. Go to the Hive Center to get your silver strips for third class.*** 
 
-"Wait," Dew called out, confusing his friends, "What's my new name?" 
+"Wait," Dew called out, confusing his friends. "What's my new name?" 
 
 ***DewDrop,*** Minder responded, ***I must attend to your friends. We will be seeing a lot of each other soon.*** 
 
@@ -452,7 +452,7 @@ DewDrop saw a flash of silver, which he hastily tried to block, but ended up on 
 
 "You're a natural," ThornPetal praised DewDrop. "Those were some pretty good reflexes." *It didn't feel that way. It felt like I'd had my stinger handed to me.* 
 
-SilverWing gave DewDrop a nod, "Not bad for a learner. You've got fast reflexes. Just... try not to use your face as a landing pad next time." 
+SilverWing gave DewDrop a nod. "Not bad for a learner. You've got fast reflexes. Just... try not to use your face as a landing pad next time." 
 
 "Thanks," DewDrop murmured. ThornPetal nodded once, almost imperceptibly, but that was enough to make him stand a little taller. 
 
@@ -460,7 +460,7 @@ SilverWing gave DewDrop a nod, "Not bad for a learner. You've got fast reflexes.
 
 On their way back toward their hexes, Minder spoke. ***Proceed to Helper tryouts.*** 
 
-"Helper?" AmberHoney asked. "Finally! Something useful instead of getting smacked around like a wax ball." 
+"Helper?" AmberHoney asked. "Finally! Something useful instead of getting smacked around like a wax ball. That tall bee was super nice though. She even folded her own wings back so I wouldn't be the only one with a handicap." 
 
 *I didn't expect the Helper training area to be in the Hive Center.* A bee with two silver strips greeted them with a smile. 
 
@@ -486,9 +486,9 @@ For the next hour, they worked on the wall until it looked good as new. SunDrop 
 
 The next few days were a blur. In the mornings, he'd go to a tryout. He always looked forward to the fighter ones, and was even starting to get the hang of it. There were always lots of bees there, and he'd never fought someone twice besides ThornPetal yet. 
 
-"I still don't get why you like it so much," AmberHoney complained, rubbing her arm. 
+"I still don't get why you like it so much," AmberHoney complained, rubbing her wing. 
 
-"Well, you like helping because you're really good at it right?" 
+"Well, you like helping because you're really good at it, right?" 
 
 "Right... " 
 
@@ -520,7 +520,7 @@ DewDrop flew to the Hive center, buzzing with anticipation. He was already sure 
 
 ***You're welcome.*** 
 
-"BloomFeather is waiting for you," The Hiver buzzed, pointing to an opening DewDrop had never noticed before. 
+"BloomFeather is waiting for you," the Hiver buzzed, pointing to an opening DewDrop had never noticed before. 
 
 "Hi, I'd like to do a helper application please," AmberHoney told the Hiver as DewDrop left. 
 
@@ -616,7 +616,7 @@ DewDrop went to fly back to their hexes. *Wait a second. We just passed applicat
 
 "WaxNectar told me we get to choose our hexes," DewDrop explained. "We can pick any hex from over there." 
 
-"Really? Huh. I guess second-class has its benefits." AmberHoney mused. 
+"Really? Huh. I guess second-class has its benefits," AmberHoney mused. 
 
 "That one feels right." PollenStem decided, pointing to one on the E3 Comb. 
 
@@ -646,9 +646,9 @@ PollenStem picked up a wad of it, easily a week of rations. She clumped it all u
 
 Minder paused for a moment, as if thinking. 
 
-***Interesting that you picked the queen's old hex.*** Minder Tabiled as she left their minds. 
+***Interesting that you picked the queen's old hex,*** Minder Tabiled as she left their minds. 
 
-"Well that wasn't weird." AmberHoney deadpanned. 
+"Well that wasn't weird," AmberHoney deadpanned. 
 
 "I guess I'm gonna be a Minder?" PollenStem asked, confused. "Wait, I don't understand. How did my touching honey let me speak into your mind?" 
 
@@ -728,11 +728,11 @@ E3 was like any other Comb. Fighter bees were training on top. A good amount, ma
 
 "ThornPetal requested me?" DewDrop asked, surprised. 
 
-***Well no, not you specifically,*** Minder clarified. ***She just asked for some new learners, because they often motivate her bees. Apparently they all really like helping new bees.*** 
+***Well, no, not you specifically,*** Minder clarified. ***She just asked for some new learners, because they often motivate her bees. Apparently they all really like helping new bees.*** 
 
 "Oh," DewDrop acknowledged, landing on the top. 
 
-***Good luck DewNap!*** Minder cheered. 
+***Good luck, DewNap!*** Minder cheered. 
 
 "Hello! DewDrop, right?" SilverWing greeted him. "Nice to see you again and congratulations on passing first try! This is where I go when I don't train with ThornPetal." 
 
@@ -888,11 +888,11 @@ BloomFeather counted them down, and on "Go!" they all took off. DewDrop stayed i
 
 "You're the bee that helped me yesterday," DewDrop puzzled, more of a statement than a question. 
 
-"Hey, congratulations MoonShine," BloomFeather called out. "That was some maneuver you pulled at the end." 
+"Hey, congratulations, MoonShine," BloomFeather called out. "That was some maneuver you pulled at the end." 
 
 "And I'll rub it in your face for a week," MoonShine teased. 
 
-"All right," BloomFeather called, "That's it for today. Go get some lunch y'all!" 
+"All right," BloomFeather called. "That's it for today. Go get some lunch y'all!" 
 
 DewDrop was about to fly off to the Hive Center for food, but Minder stopped him. ***You eat in the East Wing now.*** 
 
@@ -918,7 +918,7 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 ***Probably tonight,*** PollenStem predicted. ***But I'm not sure. AzureWind seems interested in my dream walking power, apparently that's a Teleportation-Telepathy synergy that usually needs specific training to do effectively.*** 
 
-*Wait what dream walking power?* DewDrop asked. 
+*Wait, what dream walking power?* DewDrop asked. 
 
 ***Oh. I guess Minder really did take your memories,*** PollenStem Tabiled. 
 
