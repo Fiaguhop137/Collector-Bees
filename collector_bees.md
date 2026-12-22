@@ -78,7 +78,7 @@ Amber's eyes widened just as DewDrop felt Minder leave his mind.
 
 The three flew off to the center of the Hive. They came in the main entrance and landed. The main entrance led into a massive hex that seemed to stretch on forever. 
 
-Pollen went over to a bee with two golden strips, marking her as a Hiver, "Hey, um," she stammered a little, "I'm uh, here because, um, I don't have a, uh, Minder." 
+Pollen went over to a bee with two golden strips, marking her as a Hiver. "Hey, um," she stammered a little, "I'm uh, here because, um, I don't have a, uh, Minder." 
 
 The Hiver spoke briefly to her and gestured left. Pollen flew off to the other side of the Hive Center. 
 
@@ -96,7 +96,7 @@ They flew off back for their hex.
 
 "Ready... Set... Go!" AmberHoney shouted, darting off like a streak of gold. 
 
-"Hey! No fair!" DewDrop called after her, chasing after her, "You started early!" 
+"Hey! No fair!" DewDrop called after her, chasing after her. "You started early!" 
 
 "I see a daisy!" AmberHoney shouted, her eyes gleaming as she spotted the tall, bright flower through the hive opening, "Last one there is a wilted flower!" 
 
@@ -178,7 +178,7 @@ The bee flew off, and PollenStem followed. DewDrop followed them, marveling at h
 
 "Well that was redundant," AmberHoney noted. "It's not like we didn't already know she was our guide. And I'm pretty sure we knew we were new." 
 
-"Hey, I thought it was helpful," DewDrop argued. "How else would we differentiate him from a random other passengerby?" 
+"Hey, I thought it was helpful," DewDrop argued. "How else would we differentiate her from a random other passengerby?" 
 
 "It's passerby," PollenStem corrected. *I knew that. Totally.* 
 
@@ -222,7 +222,7 @@ She flapped it a few times before asking, "What?"
 
 "Okay, what?" PollenStem looked confused. 
 
-"Follow DewDrop to the new flower patch," Minder's voice buzzing near PollenStem's ear, "Then collect nectar." 
+"Follow DewDrop to the new flower patch," Minder's voice buzzing near PollenStem's ear from absolutely nothing at all that is not lime nor a strip. "Then collect nectar." 
 
 DewDrop felt an **understanding** of where he was meant to go. He got out and flew towards the exit, somehow knowing the terrain even though he had never been here before. It was as if the muscle memory had been inserted into his mind. AmberHoney also seemed to know where to go, but PollenStem looked more confused, following rather than knowing. 
 
@@ -250,7 +250,7 @@ The Hiver turned away, the line shuffling forward. The bee in front of DewDrop b
 
 "I-I-" DewDrop stammered, eventually managing to buzz, "My name's DewDrop," before the Hiver looked right at IvyBurr, and spoke, not to IvyBurr, but speaking into IvyBurr as if something was watching. Then DewDrop remembered: IvyBurr probably had a Minder too. 
 
-IvyBurr flew out of the Hive, wings trembling, as if they were trying to resist their own movement. Then her wings just... froze. As if they had suddenly been encased in wet honey. DewDrop wanted to watch her go, but the bee behind him nudged his leg. He gulped and poured out his nectar. The Hiver nodded him on. He stepped aside for AmberHoney. 
+IvyBurr flew out of the Hive, wings trembling, as if they were trying to resist their own movement. Then her wings just... froze. As if they had suddenly been encased in wet honey. And then she fell out of the sky. DewDrop wanted to keep watching, but the bee behind him nudged his leg. He gulped and poured out his nectar. The Hiver nodded him on. He stepped aside for AmberHoney. 
 
 She finished quickly, then PollenStem stepped up. The Hiver frowned, but she got through safely. DewDrop breathed a sigh of relief. 
 
@@ -594,7 +594,7 @@ DewDrop noticed PollenStem already had two silver strips. She hurried over to hi
 
 ***Congratulations on you all passing. The rest of the day is yours,*** Minder told them. 
 
-***DewDrop, I am sorry for not warning you. We're not supposed to tell you about the applications until you finish one,*** Minder apologized. 
+***DewDrop, I am sorry for not warning you. We're not supposed to tell you about the applications until you finish one. I was pretty confident you'd be okay, and you passed!*** Minder apologized. 
 
 "You guys go ahead. I'll catch up soon," AmberHoney buzzed as the Hiver dug through a pile of strips for more second-class ones. She flexed her clipped left wing with a wry smirk. "Turns out you don't need perfect aerodynamics to be helpful." 
 
@@ -646,7 +646,7 @@ PollenStem picked up a wad of it, easily a week of rations. She clumped it all u
 
 Minder paused for a moment, as if thinking. 
 
-***Interesting that you picked the queen's old hex,*** Minder Tabiled as she left their minds. 
+***Interesting that you picked the queen's old hex,*** Minder buzzed as she left their minds. 
 
 "Well that wasn't weird," AmberHoney deadpanned. 
 
@@ -902,7 +902,7 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 ***Hello!*** PollenStem's voice appeared in DewDrop's mind again, similar to what Minder did. 
 
-*Hi,* DewDrop thought, *Can you hear me like this?* 
+*Hi,* DewDrop thought. *Can you hear me like this?* 
 
 ***Yes,*** PollenStem Tabiled. 
 
@@ -946,9 +946,9 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 "...That you woke us up before sunrise?" PollenStem complained. 
 
-"No," AmberHoney buzzed. "That all these concerning things have been happening to us, and yet we don't really seem to care. A bee was **killed** just a few weeks ago, and neither you, DewDrop, or I did a single thing about it." 
+"No," AmberHoney buzzed. "That all these concerning things have been happening to us, and yet we don't really seem to care. A bee was **killed** just over a week ago, and neither you, DewDrop, nor I did a single thing about it." 
 
-"Well good morning to you too Ambe-" DewDrop slurred, finally getting up. 
+"Well, good morning to you too Ambe-" DewDrop slurred, finally getting up. 
 
 "Firstly, my name is AmberHoney. Secondly, how can you be sleeping at a time like this? We just found out PollenStem has some kind of magic Tabilism powers, and neither of us care," AmberHoney complained. "It's almost like... a force is pressing on us at all times. Like an overwhelming, oppressive hand on our emotions. Permanently." 
 
@@ -962,9 +962,9 @@ AmberHoney started. "Yes! In fact, pax means peace. Almost as if giving a hint a
 
 "But wouldn’t it be a force for peace?" DewDrop asked, ignoring Minder. 
 
-"Well, yes! Think about it. There hasn't been a major war for years because Wasp Hive is too scared of the supposed powers the queen has," AmberHoney buzzed. "And on top of that, there aren't even any rebellions because we're all too docile to do anything!" 
+"Well, yes! Think about it. There hasn't been a major war for years because Wasp Hive is too scared to attack by reputation alone," AmberHoney buzzed. "And on top of that, there aren't even any rebellions because we're all too docile to do anything!" 
 
-TBC
+"So what are you saying?" PollenStem asked. "That Telepax is real, but it's just not what AzureWind said it was? That makes sense; I don't particularly trust what AzureWind has to say."
 
 ## Brainstorming
 
