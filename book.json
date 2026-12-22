@@ -8,17 +8,18 @@
             "title":"Book One: Bumble",
             "folder":"bumble",
             "chapters":[
-                {"title":"Prologue","file":"prologue.md"},
-                {"title":"Chapter One","file":"chapter_one.md"},
-                {"title":"Chapter Two","file":"chapter_two.md"},
-                {"title":"Chapter Three","file":"chapter_three.md"},
-                {"title":"Chapter Four","file":"chapter_four.md"},
-                {"title":"Chapter Five","file":"chapter_five.md"},
-                {"title":"Chapter Six","file":"chapter_six.md"},
-                {"title":"Chapter Seven","file":"chapter_seven.md"},
-                {"title":"Chapter Eight","file":"chapter_eight.md"},
-                {"title":"Chapter Nine","file":"chapter_nine.md"},
-                {"title":"Chapter Ten","file":"chapter_ten.md"}
+                {"title":"Prologue","file":"00.md"},
+                {"title":"Chapter One","file":"01.md"},
+                {"title":"Chapter Two","file":"02.md"},
+                {"title":"Chapter Three","file":"03.md"},
+                {"title":"Chapter Four","file":"04.md"},
+                {"title":"Chapter Five","file":"05.md"},
+                {"title":"Chapter Six","file":"06.md"},
+                {"title":"Chapter Seven","file":"07.md"},
+                {"title":"Chapter Eight","file":"08.md"},
+                {"title":"Chapter Nine","file":"09.md"},
+                {"title":"Chapter Ten","file":"10.md"},
+                {"title":"Chapter Eleven","file":"11.md"}
             ]
         },
         {

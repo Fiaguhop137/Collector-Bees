@@ -940,6 +940,28 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 "That was interesting," DewDrop buzzed aloud. His own voice sounded odd to him aloud, after speaking in his head for so long.
 
+### Chapter Eleven
+
+"You know what's weird?" AmberHoney's voice woke DewDrop up. 
+
+"...That you woke us up before sunrise?" PollenStem complained. 
+
+"No," AmberHoney buzzed. "That all these concerning things have been happening to us, and yet we don't really seem to care. A bee was **killed** just a few weeks ago, and neither you, DewDrop, or I did a single thing about it." 
+
+"Well good morning to you too Ambe-" DewDrop slurred, finally getting up. 
+
+"Firstly, my name is AmberHoney. Secondly, how can you be sleeping at a time like this? We just found out PollenStem has some kind of magic Tabilism powers, and neither of us care," AmberHoney complained. "It's almost like... a force is pressing on us at all times. Like a overwhelming, oppressive hand on our emotions at all times." 
+
+"Well thats... a cheerful thought to wake up to," DewDrop responded. 
+
+"Like... Telepax?" PollenStem supplied. 
+
+AmberHoney started. "Yes! In fact, pax means peace. Almost as if giving a hint as to the power. What if Telepax allows it's user to **control the emotions of other bees**?" 
+
+***I have to say, I've never heard that theory before,*** Minder interjected. ***I'm also here to complain that you made me wake up at the crack of dawn to Mind you.*** 
+
+TBC
+
 ## Brainstorming
 
 ### Magic system
