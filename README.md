@@ -31,7 +31,7 @@ Run this from the repository root to combine every book and chapter back into th
 python3 compile.py
 ```
 
-Lore is omitted by default. To append the root-level lore file, use:
+Lore is omitted by default. To append the lore file, use:
 
 ```sh
 python3 compile.py --show-lore
