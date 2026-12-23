@@ -147,9 +147,11 @@ Telepax combines both allomantic external mental powers at Lord Ruler Tier Stren
 
 The "Snapping" Requirement: Anyone can theoretically unlock Telepax, but it requires enduring severe, near-lethal trauma with a genuine risk of death. 
 
-The Self-Sustaining Trap: Because the Queen constantly suppresses extreme emotions across the Hive, bees rarely reach the emotional breaking point needed to snap. 
+The Self-Sustaining Trap: Because the Queen constantly suppresses extreme emotions across the Hive, it becomes impossible for bees to reach the intense trauma and near death experience needed to snap
 
-Permanent Power Wipe: Snapping strips away all other Tabilism powers—a Telepacifica cannot use Telepathy, Teleportation, Telekinesis, or Body Control, forcing the Queen to rely entirely on Minders as her eyes, ears, and enforcers. 
+Permanent Power Wipe: Snapping strips away all other Tabilism powers. a snapped bee cannot use Telepathy, Teleportation, Telekinesis, or any synergies, forcing the Queen to rely entirely on Minders as her eyes, ears, and enforcers. 
+
+also, you only get one. 
 
 Conjugating it:
 Telepax(like telepathy)
