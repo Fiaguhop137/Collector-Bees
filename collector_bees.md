@@ -860,7 +860,7 @@ PollenStem stuck out her tongue at AmberHoney. "ANYWAYS, I then proceeded to sho
 
 'Well,' AzureWind replied. 'There is one other one. But there can only ever be one: **The Telepax.**' 
 
-She said this **SO DRAMATICALLY** by the way. Like it was so over the top. But then she explained that Telepax is a special power possessed only by the queen. It lets her know everything, do anything, and be everywhere. So basically Telepacificatrices, which is in fact the actual name for bees with Telepax, are super powerful and magical, which makes sense cuz she's the queen." 
+She said this **SO DRAMATICALLY** by the way. Like it was so over the top. But then she explained that Telepax is a special power possessed only by the queen. It lets her know everything, do anything, and be everywhere. So basically Telepacificae, which is in fact the actual name for bees with Telepax, are super powerful and magical, which makes sense cuz she's the queen." 
 
 ***I should mention that those powers are largely myth. If she actually had those powers, I'd be long dead. Anyway, I'm here to tell you to GET SOME SLEEP because YOU HAVE WORK TOMORROW,*** Minder interrupted. 
 

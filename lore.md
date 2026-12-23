@@ -136,13 +136,73 @@ Main antagonists for the books:
 - Wasp: 4.
 
 ### Story notes
+DewDrop is canonically transmasc. 
 
-DewDrop is canonically transmasc.
+I want DewDrop to be in a constant state of "I have NO CLUE what's going on, but AmberHoney and PollenStem seem to say this is right, so I'm going to do that and assume they're smarter than me." 
 
-I want DewDrop to be in a constant state of "I have NO CLUE what's going on, but AmberHoney and PollenStem seem to say this is right, so I'm going to do that and assume they're smarter than me."
+### Telepax
+Telepax is a hidden fourth power of Tabilism, and is actually one of three hidden powers 
+
+Telepax combines both allomantic external mental powers at Lord Ruler Tier Strength. At full strength, Telepax cuts directly through standard Tabilist mental shields. 
+
+The "Snapping" Requirement: Anyone can theoretically unlock Telepax, but it requires enduring severe, near-lethal trauma with a genuine risk of death. 
+
+The Self-Sustaining Trap: Because the Queen constantly suppresses extreme emotions across the Hive, bees rarely reach the emotional breaking point needed to snap. 
+
+Permanent Power Wipe: Snapping strips away all other Tabilism powers—a Telepacifica cannot use Telepathy, Teleportation, Telekinesis, or Body Control, forcing the Queen to rely entirely on Minders as her eyes, ears, and enforcers. 
+
+Conjugating it:
+Telepax(like telepathy)
+| Plurality | Nominative | Genitive | Dative | Accusative | Ablative |
+|-|-|-|-|-|-|
+| Singular | Telepax | Telepacis | Telepaci | Telepacem | Telepace |
+| Plural | Telepaces | Telepacum | Telepacibus | Telepaces | Telepacibus |
+
+Telepacifica(like a telepath)
+| Plurality | Nominative | Genitive | Dative | Accusative | Ablative |
+|-|-|-|-|-|-|
+| Singular | Telepacifica | Telepacificae | Telepacificae | Telepacificam | Telepacifica |
+| Plural | Telepacificae | Telepacificarum | Telepacificis | Telepacificas | Telepacificis |
+
+These are all feminine but idc cuz boys dont exist except for DewDrop and I have no plans to put DewDrop through existential horrors and torture for the sake of plot
+
+Oh also i mentioned two others:
+
+Teletempus: Seeing far...through time. (Teleaugura)
+
+Televigor: Seeing far...and you get abs. (Televegeta)
+
+conjugations are as expected,
+
+Teletempus(like tempus)
+| Plurality | Nominative | Genitive | Dative | Accusative | Ablative |
+|-|-|-|-|-|-|
+| Singular | Teletempus | Teletemporis | Teletempori | Teletempus | Teletempore |
+| Plural | Teletempora | Teletemporum | Teletemporibus | Teletempora | Teletemporibus |
+
+Teleaugura(like augura)
+| Plurality | Nominative | Genitive | Dative | Accusative | Ablative |
+|-|-|-|-|-|-|
+| Singular | Teleaugura | Teleaugurae | Teleaugurae | Teleauguram | Teleaugura |
+| Plural | Teleaugurae | Teleaugurarum | Teleauguris | Teleauguras | Teleauguris |
+
+Televigor(like vigor)
+| Plurality | Nominative | Genitive | Dative | Accusative | Ablative |
+|-|-|-|-|-|-|
+| Singular | Televigor | Televigoris | Televigori | Televigorem | Televigore |
+| Plural | Televigores | Televigorum | Televigoribus | Televigores | Televigoribus |
+
+Televegeta(like vegeta)
+| Plurality | Nominative | Genitive | Dative | Accusative | Ablative |
+|-|-|-|-|-|-|
+| Singular | Televegeta | Televegetae | Televegetae | Televegetam | Televegeta |
+| Plural | Televegetae | Televegetarum | Televegetis | Televegetas | Televegetis |
+
+prolly wont see much of these powers so i just wasted my time declensioning these but its whatever
+
+im sure my latin teacher will appreciate this tho
 
 ### Credits
-
 Meeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (for chapters 1-11).
 
 Britannica for the placeholder cover.
